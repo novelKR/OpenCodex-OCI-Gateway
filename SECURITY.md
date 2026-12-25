@@ -2,9 +2,7 @@
 
 ## Supported versions
 
-Security fixes are provided for the latest published release. Experimental
-container profiles are supported only to the extent stated in their release
-notes and are not promoted to the default deployment without live acceptance.
+This repository is no longer maintained. No version receives security fixes.
 
 ## Reporting a vulnerability
 
