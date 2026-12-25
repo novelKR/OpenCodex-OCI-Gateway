@@ -1,5 +1,19 @@
 # OpenCodex OCI Gateway and Runtime
 
+> [!IMPORTANT]
+> **This repository is no longer maintained.**
+>
+> The macOS Relay app, the OpenCodex container images and the gateway templates
+> receive no more fixes, including security fixes. Do not use them for new installations.
+>
+> - For OpenCodex itself, use the upstream project: https://github.com/lidge-jun/opencodex
+> - Published releases stay available for reference only.
+> - The container images have been removed.
+>
+> **이 저장소는 더 이상 관리하지 않습니다.** macOS Relay 앱, OpenCodex 컨테이너 이미지,
+> 게이트웨이 템플릿은 보안 수정을 포함해 어떤 수정도 받지 않습니다. 새로 설치하지 마세요.
+> OpenCodex는 위의 upstream 프로젝트를 사용하세요.
+
 This repository publishes two distinct OpenCodex delivery tracks: the existing OCI
 Gateway deployment and a separately qualified, multi-architecture Runtime candidate.
 They share reviewed source inputs and security tooling, but they are different images
